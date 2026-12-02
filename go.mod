@@ -1,6 +1,6 @@
 module github.com/cyrax13/gosu
 
-go 1.26
+go 1.27
 
 require (
 	github.com/moby/sys/user v0.4.1
