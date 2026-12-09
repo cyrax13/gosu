@@ -14,7 +14,7 @@ func init() {
 }
 
 func version() string {
-	// 1.20.2 (go1.27.4 on linux/amd64; gc)
+	// 1.20.2 (go1.27.5 on linux/amd64; gc)
 	return Version + ` (` + runtime.Version() + ` on ` + runtime.GOOS + `/` + runtime.GOARCH + `; ` + runtime.Compiler + `)`
 }
 
